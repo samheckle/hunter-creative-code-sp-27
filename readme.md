@@ -14,6 +14,7 @@ MDEP 234
 | Brightspace                 | For assignment due dates and submissions                                    |
 | https://editor.p5js.org/    | Tool used to write our p5.js code.                                          |
 | https://p5js.org/reference/ | Our "textbook" for the class                                                |
+
 ## Overview
 
 This course explores the expressive potential of computer programming in media production and provides a theoretical framework for interdisciplinary artistic practices that use generative systems in their creation including drawing, poetry, music, and video production.
