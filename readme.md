@@ -33,6 +33,7 @@ This course explores the expressive potential of computer programming in media p
 4. Create modular and repeatable code
 5. Invent interactive works of art through the use of computer programming
 6. Think critically to engage with the software around us.
+
 ## Course Requirements
 
 | Grading | |
@@ -92,6 +93,7 @@ Extra credit will be offered on a rolling basis. Please see the related discussi
 - Can you explain that word “blah” you said?
 - Can you please speak a little slower?
 - In online sections, please make liberal use of the chat!
+  
 #### Outside of Class
 - Reach out to your professor via email
 - Book office hours
@@ -133,7 +135,7 @@ I highly encourage searching for extra resources online, as long as you cite you
 3. [Patt Vira](https://www.youtube.com/@pattvira)
 4. [xin xin](https://youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU&si=ZiD58xLrUTDav748)
 5. [My Coding Show](https://www.youtube.com/@mycodingshow)
-6. Qtv [Creative Coding Tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) | also on [bilibili](https://space.bilibili.com/442343394)
+6. Qtv [Creative Coding Tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) (also on [bilibili](https://space.bilibili.com/442343394))
 7. [HappyCoding.io](https://happycoding.io/)
 
 | Schedule | Outline                                                                                                          | Assignment                              |
@@ -153,6 +155,7 @@ I highly encourage searching for extra resources online, as long as you cite you
 | Week 13  | Final Project Check-ins & Group Feedback                                                                         | Book Zoom 1:1 Session                   |
 | Week 14  | Final Project 1:1s                                                                                               | Project #5 (Final)                      |
 | Week 15  | Final Project Presentations **last day for resubmissions, extra credit, and make up office hour participation.** |                                         |
+
 ## Projects
 
 ### Project 1
@@ -207,6 +210,7 @@ I highly encourage searching for extra resources online, as long as you cite you
 - Documentation (in two parts):
     - Part 1: Add your 3 slides to the shared slide deck following our template.
     - Part 2: Write your regular documentation process included in your discussion post. See "[How to Write Good Documentation](https://samheckle.github.io/how-to/write-good-documentation)" for full details on documentation.
+
 ### Project 4
 
 **Prompt:** Create an interactive music video! You will be working on this project with 2-3 people. There is no time requirement for the "video", but at minimum you should be able to change the audio and the visual based off an interaction. There will be two deliverables for this project: a proposal and the final sketch.
@@ -232,6 +236,7 @@ I highly encourage searching for extra resources online, as long as you cite you
 - Documentation (in two parts):
     - Part 1: Add your slides to the shared slide deck following our template.
     - Part 2: Write your regular documentation process included in your discussion post. See "[How to Write Good Documentation](https://samheckle.github.io/how-to/write-good-documentation)" for full details on documentation.
+
 ### Project 5 (Final)
 
 **Prompt:** Decide on a research question that is related to your broader creative interests that you can answer using a new p5.js library. From this question, you will pick a p5.js library to research, explore, and develop an interactive art piece that demonstrates what you learned from the library. You can optionally work on this project with a partner. There are three parts to this project: a proposal, final 1:1 meeting, and the final sketch.
@@ -257,16 +262,19 @@ I highly encourage searching for extra resources online, as long as you cite you
 - Documentation (in two parts):
     - Part 1: Add your slides to the shared slide deck following our template.
     - Part 2: Write your regular documentation process included in your discussion post. See "[How to Write Good Documentation](https://samheckle.github.io/how-to/write-good-documentation)" for full details on documentation.
+
 ## Readings
 
 ### Reading #1
 - [The Language of New Media (2001)](https://dss-edit.com/plu/Manovich-Lev_The_Language_of_the_New_Media.pdf) by Lev Manovich: Chapter 1 (pages 19 - 61)
+
 ### Reading #2
 - **Pick one** activity to complete:
 	- [AI Purity Test](https://www.aipuritytest.org/) by [Tina Tarighian](https://tina.zone/index.html)
 	- [How to Train Your Chatbot](https://howtotrainyourchatbot.com/) by [Alia ElKattan](https://www.instagram.com/aliaelkattan/)
 - [How AI assistance impacts the formation of coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills) Anthropic, 2026
 - [ChatGPT is a Blurry JPEG of the Web](https://archive.is/V8IT4) Ted Chiang, 2023
+
 ### Reading #3
 - [On Domain Naming](https://ambient.institute/domain-naming/) (Amisola, 2023)
 - [Heavy Lies the Digital Cloud](https://www.bylinebyline.com/articles/digital-cloud-memory-technology) (Manges, 2025)
@@ -275,6 +283,7 @@ I highly encourage searching for extra resources online, as long as you cite you
 ### Reading #4
 - [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) (Vannevar Bush, 1945)
 - [Interfaced](https://loriemerson.net/2020/02/07/interfaced/) - Lori Emerson, 2020
+
 ## University Policies
 
 ### Academic Integrity
@@ -306,12 +315,12 @@ Counseling and Wellness Services (CWS) is another campus resource and service ce
 ### Immigrant Student Success Center
 
 The Immigrant Student Success Center advocates for our undocumented and immigrant students at Hunter College. The Center aims to foster a safe, empowering, and community of belonging to all students, regardless of status, through informative resources, advising, programming, scholarships, and advocacy.
-https://www.hunter.cuny.edu/students/student-affairs/immigrant-student-success-center/
+[https://www.hunter.cuny.edu/students/student-affairs/immigrant-student-success-center/](https://www.hunter.cuny.edu/students/student-affairs/immigrant-student-success-center/)
 
 ### Other Emergency Resources for Students
 
 There are a variety of supports available, including the Purple Apron Food Pantry.
-https://www.hunter.cuny.edu/students/health-wellness/emergency-support-resources/
+[https://www.hunter.cuny.edu/students/health-wellness/emergency-support-resources/](https://www.hunter.cuny.edu/students/health-wellness/emergency-support-resources/)
 
 ---
 
